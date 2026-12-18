@@ -78,3 +78,10 @@ done
 ```
 
 Strict multi-instance accuracy counts a problem as passed only when every selected instance passes. Its denominator is the 11 multi-instance problems per run. The embedded-example and strict-task metrics each have 12 problems per run. The published error bars use sample standard error across the three runs.
+# Measured attempt audit
+
+The [attempt ledger](results/attempt-ledger.json) records the setup timestamps, solver checks, outcomes and source SHA-256 values for all 72 measured trials. The per-problem native and Harbor pass indicators are in run order. Their mean squared difference over the 11 multi-instance problems is 5/99.
+
+All 72 attempts finished environment and agent setup. All 36 Harbor verifiers loaded the pinned solver archive. In one native attempt the agent timed out after writing a program, which the evaluator scored. In one Harbor attempt the agent timed out without writing a program. The original verifier logged the missing file and the attempt counted as a failed task with zero evaluated instances. The other 71 attempts have a native evaluator result with the expected solver image and candidate hash.
+
+With access to the original campaign directories, run `uv run --no-project python harbor_parity/audit_attempts.py CAMPAIGN OUTPUT.json` to repeat the checks. The ledger can also be joined to the published per-attempt results by matching `source_run_sha256` to `source_record_sha256`.
