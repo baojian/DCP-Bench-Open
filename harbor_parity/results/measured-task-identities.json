@@ -1,0 +1,14 @@
+{
+  "audited_at": "2026-12-18T13:40:23+00:00",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "benchmark_revision": "3f7e121301e0ea4565e20d8ee0660e799686c194",
+  "measured_attempts": 72,
+  "additional_model_cost_usd": 0,
+  "checks": {
+    "native_task_ids_match": 72,
+    "harbor_case_manifests_match": 36,
+    "evaluated_program_reference_and_instance_hashes_match": 71,
+    "missing_submissions": 1
+  },
+  "attempt_ledger": "https://github.com/baojian/DCP-Bench-Open/blob/9228401facbbfe55e613ef690b93db335e34a97e/harbor_parity/results/attempt-ledger.json"
+}

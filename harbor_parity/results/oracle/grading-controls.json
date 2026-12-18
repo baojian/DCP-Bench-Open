@@ -1,0 +1,37 @@
+{
+  "job": "10140",
+  "started_at": "2026-12-18T21:18:37+08:00",
+  "finished_at": "2026-12-18T21:19:10+08:00",
+  "backend": "Linux/amd64 Docker",
+  "task": "sudoku",
+  "benchmark_revision": "3f7e121301e0ea4565e20d8ee0660e799686c194",
+  "cpus": 6,
+  "memory_gib": 18,
+  "allocation_limit_minutes": 15,
+  "model": null,
+  "seed": null,
+  "model_cost_usd": 0,
+  "verifier_image": "sha256:a60fa360c76386753350c603cb3134e66df2874204a559809e483c84acff7e95",
+  "file_sha256": {
+    "grade.py": "8781941d9b31c9c03cb3a43dd26dd2ccf616a550c2ada03742cf83bac6296bd2",
+    "test.sh": "1919a9b8401bcb24ba5a4ab62600c98b7a779a04fadbf00d434aced4a835d31c",
+    "Dockerfile": "2520bf9cebce2752c682e554ab91f61b2e82feac803f64da896c0ff3ad78b386"
+  },
+  "controls": {
+    "bad-archive": {
+      "exit_code": 1,
+      "reward": null,
+      "reason": "solver_archive_checksum_mismatch"
+    },
+    "missing-model": {
+      "exit_code": 1,
+      "reward": 0,
+      "reason": "missing_model"
+    },
+    "incorrect-model": {
+      "exit_code": 1,
+      "reward": 0,
+      "reason": "invalid_solution"
+    }
+  }
+}

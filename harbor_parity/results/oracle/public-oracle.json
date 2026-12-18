@@ -1,0 +1,32 @@
+{
+  "job": "10139",
+  "started_at": "2026-12-18T13:18:05.691263Z",
+  "finished_at": "2026-12-18T13:19:25.784087Z",
+  "harbor_revision": "96c86af3bc6d7e92f21fc771d21273be4714c8e9",
+  "benchmark_revision": "3f7e121301e0ea4565e20d8ee0660e799686c194",
+  "backend": "Linux/amd64 Docker",
+  "builder": "dcp-pr48-public-10137",
+  "agent": "oracle",
+  "model": null,
+  "seed": null,
+  "model_cost_usd": 0,
+  "cpus": 6,
+  "memory_gib": 18,
+  "timeout_minutes": 25,
+  "command": "harbor run -p DATASET/sudoku -a oracle -n 1 --max-retries 0 --force-build",
+  "task": "sudoku",
+  "task_checksum": "281750c6eaaf29f716448fef0b2356ca0365432aaf5807f458b7456fe11ef2ef",
+  "agent_network_mode": "no-network",
+  "verifier_mode": "separate",
+  "reward": 1.0,
+  "exceptions": 0,
+  "instances": [
+    "example",
+    "json:1",
+    "json:2",
+    "json:3",
+    "json:4"
+  ],
+  "native_solver_image": "sha256:e2a8e21ab8dec3f58e0345e0f5419f89f40c5dd55641b83eeef760c3f4aab67a",
+  "runtime_release": "https://github.com/baojian/DCP-Bench-Open/releases/tag/harbor-runtime-v0.3.0-1"
+}
