@@ -1,0 +1,56 @@
+{
+  "problem": "csplib_049_number_partitioning",
+  "arm": "harbor",
+  "trial_id": "4395e36a-54cc-4b3f-9f1d-a355a878987f",
+  "status": "evaluated",
+  "generation_stop_reason": null,
+  "reason": "accepted",
+  "accepted": true,
+  "example_accepted": true,
+  "instance_ids": [
+    "example",
+    "json:1",
+    "json:2"
+  ],
+  "instance_passes": 3,
+  "submitted_sha256": "9383115a6fe001c684ee36d51a0d68985a28d29b456c34822eaba643f48f490e",
+  "public_sha256": {
+    "instruction.md": "7ac2f3d09088358cc0e944a3e7bca6b4186291e5e370e5dfeeb3a1bbcd39c8a9",
+    "task.toml": "289237cec2228943191a51fd0292b7a95f6e9ca6b174a54776f55d7ebe8d4c6f",
+    "environment/Dockerfile": "87cb73a6c7bfc1305b57feb89e2403c4669811d69ef63f1aba70c5ebcdefe54e",
+    "environment/example.json": "62c8f277b250fa73713fdee8b984ef71bdd8b0e73afdb98fe3e7860d99554aaa",
+    "environment/INPUT.md": "e07cb0b26931da9d4ce254c6e8b075297efea0f2dfd2c7510c8cbe9fad6c74d0",
+    "environment/CPMPY_SKILL.md": "9d7097ae5387699596b172e628b8bb2bed04ca872066bf0632b666e95107694d"
+  },
+  "served_models": [
+    "deepseek/deepseek-v4.1-flash-1017"
+  ],
+  "input_tokens": 50911,
+  "cached_tokens": 46976,
+  "output_tokens": 4463,
+  "token_price_estimate_usd": "0.00183586144",
+  "started_at": "2026-12-18T08:02:07.278916+00:00",
+  "finished_at": "2026-12-18T08:03:54.364145+00:00",
+  "wall_seconds": 107.08525221608579,
+  "outcomes": [
+    {
+      "id": "example",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "b300633032f2001b3ee950efc80290f4ad20b887fadc76c19af57774ad110354"
+    },
+    {
+      "id": "json:1",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "78e629c92dd3d2d83954a8ea8d607938a69a1c5e828a7e406abcd6ccb1fd0de0"
+    },
+    {
+      "id": "json:2",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "994c2b575f16793e25af2c164ec7d71aa9c663ee5d13c718f20dc05032081128"
+    }
+  ],
+  "source_record_sha256": "23be5ac6f84799d22036d0bb223db35cdd75cda9a0800d6e8178849307a6e941"
+}

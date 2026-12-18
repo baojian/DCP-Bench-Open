@@ -1,0 +1,51 @@
+jobs_dir: jobs
+n_attempts: 1
+orchestrator:
+  type: local
+  n_concurrent_trials: 1
+environment:
+  type: docker
+  delete: true
+  force_build: true
+  mounts:
+  - type: bind
+    source: /usr/bin/tmux
+    target: /usr/local/bin/tmux
+    read_only: true
+  - type: bind
+    source: /usr/lib/x86_64-linux-gnu/libevent_core-2.1.so.7
+    target: /usr/lib/x86_64-linux-gnu/libevent_core-2.1.so.7
+    read_only: true
+  - type: bind
+    source: /usr/lib/x86_64-linux-gnu/libutempter.so.0
+    target: /usr/lib/x86_64-linux-gnu/libutempter.so.0
+    read_only: true
+agents:
+- name: terminus-2
+  model_name: openai/deepseek/deepseek-v4.1-flash-1017
+  base_url: https://openrouter.ai/api/v1
+  model_api_format: openai_chat_completions
+  model_api_key_name: OPENROUTER_API_KEY
+  override_timeout_sec: 600
+  kwargs:
+    max_turns: 20
+    temperature: 0.2
+    record_terminal_session: false
+    llm_call_kwargs:
+      extra_body:
+        reasoning:
+          enabled: false
+        provider:
+          order:
+          - deepinfra/fp8
+          allow_fallbacks: false
+          require_parameters: true
+          max_price:
+            prompt: 0.098
+            completion: 0.294
+            request: 0
+    model_info:
+      max_input_tokens: 1048576
+      max_output_tokens: 393216
+datasets:
+- path: datasets/dcp-bench-open-parity

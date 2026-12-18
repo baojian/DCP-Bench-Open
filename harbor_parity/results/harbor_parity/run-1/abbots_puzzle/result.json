@@ -1,0 +1,42 @@
+{
+  "problem": "abbots_puzzle",
+  "arm": "harbor",
+  "trial_id": "6be8b6c0-b296-436e-be14-856b63114ad2",
+  "status": "evaluated",
+  "generation_stop_reason": null,
+  "reason": "accepted",
+  "accepted": true,
+  "example_accepted": true,
+  "instance_ids": [
+    "example"
+  ],
+  "instance_passes": 1,
+  "submitted_sha256": "4a451072deae8a19d2a8ab3b77e16b0032e0931cf0ad83807a1dfd39617379e4",
+  "public_sha256": {
+    "instruction.md": "097331803d6c4f4f272ef3a2554acf4737afe0e70b39411498b1e64f38c827dd",
+    "task.toml": "cfc5cc730f14344374540e4c8cfb6c4ef114f745dd5f9cdc5fa2245611b16a04",
+    "environment/Dockerfile": "87cb73a6c7bfc1305b57feb89e2403c4669811d69ef63f1aba70c5ebcdefe54e",
+    "environment/example.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "environment/INPUT.md": "989a942cdc0ddfe3106d6ce8ed3d8df36f5b33faab5a472c4719bf2d6ef347aa",
+    "environment/CPMPY_SKILL.md": "9d7097ae5387699596b172e628b8bb2bed04ca872066bf0632b666e95107694d"
+  },
+  "served_models": [
+    "deepseek/deepseek-v4.1-flash-1017"
+  ],
+  "input_tokens": 22150,
+  "cached_tokens": 18944,
+  "output_tokens": 1051,
+  "token_price_estimate_usd": "0.00067887736",
+  "started_at": "2026-12-18T06:50:55.611710+00:00",
+  "finished_at": "2026-12-18T06:52:02.084906+00:00",
+  "wall_seconds": 66.47322058398277,
+  "outcomes": [
+    {
+      "id": "example",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    }
+  ],
+  "source_record_sha256": "44ee7e1cd04f5a676a3b5d7f00b9512177dc7c1496e514ba94a94f9746765b20"
+}

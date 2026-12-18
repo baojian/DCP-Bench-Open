@@ -1,0 +1,1963 @@
+{
+  "created_at": "2026-11-26T02:34:04.077799+00:00",
+  "agent": "oracle",
+  "model": null,
+  "summary": {
+    "harbor": {
+      "tasks_passed": 164,
+      "instances_passed": 634
+    },
+    "native": {
+      "tasks_passed": 164,
+      "instances_passed": 634
+    }
+  },
+  "problems": [
+    {
+      "problem": "abbots_puzzle",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "added_corners",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "age_changing",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "ages_of_the_sons",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "aircraft_assignment",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "aircraft_landing",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "allergy",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "among",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "appointment_scheduling",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "arch_friends",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "archery_puzzle",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "assignment_costs",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "autoref",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "bales_of_hay",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "bananas",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "best_host",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "big_bang2",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "bin_packing",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "birthday_coins",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "bowls_and_oranges",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "broken_weights",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "building_blocks",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "bus_scheduling",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "cabling",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "calvin_puzzle",
+      "instance_ids": [
+        "example",
+        "json:1"
+      ],
+      "reward": 1.0,
+      "native_passes": 2,
+      "harbor_passes": 2
+    },
+    {
+      "problem": "candies",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "capital_budget",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "car_selection",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "cell_tower",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "chess_set",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "circling_squares",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "circular_table_averbach_1_2",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "clock_triplets",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "cmo_2012",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "coin3_application",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "coins_grid",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "contracting_costs",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "covering_opl",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "crew",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "crossword",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "crypta",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "csplib_001_car_sequencing",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4",
+        "json:5",
+        "json:6",
+        "json:7",
+        "json:8",
+        "json:9",
+        "json:10",
+        "json:11",
+        "json:12",
+        "json:13",
+        "json:14",
+        "json:15",
+        "json:16",
+        "json:17",
+        "json:18",
+        "json:19",
+        "json:20",
+        "json:21"
+      ],
+      "reward": 1.0,
+      "native_passes": 22,
+      "harbor_passes": 22
+    },
+    {
+      "problem": "csplib_002_template_design",
+      "instance_ids": [
+        "example",
+        "json:2"
+      ],
+      "reward": 1.0,
+      "native_passes": 2,
+      "harbor_passes": 2
+    },
+    {
+      "problem": "csplib_003_quasigroup_existence",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3"
+      ],
+      "reward": 1.0,
+      "native_passes": 4,
+      "harbor_passes": 4
+    },
+    {
+      "problem": "csplib_005_autocorrelation",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_006_golomb_rulers",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_007_all_interval",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_008_vessel_loading",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_009_perfect_square_placement",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:3",
+        "json:4",
+        "json:5",
+        "json:6"
+      ],
+      "reward": 1.0,
+      "native_passes": 6,
+      "harbor_passes": 6
+    },
+    {
+      "problem": "csplib_010_social_golfers_problem",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4",
+        "json:5",
+        "json:6",
+        "json:7"
+      ],
+      "reward": 1.0,
+      "native_passes": 8,
+      "harbor_passes": 8
+    },
+    {
+      "problem": "csplib_011_acc_basketball_schedule",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "csplib_012_nonogram",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:5",
+        "json:6",
+        "json:7",
+        "json:8",
+        "json:9",
+        "json:10",
+        "json:11",
+        "json:12",
+        "json:13"
+      ],
+      "reward": 1.0,
+      "native_passes": 13,
+      "harbor_passes": 13
+    },
+    {
+      "problem": "csplib_013_progressive_party_problem",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4",
+        "json:5",
+        "json:6",
+        "json:7",
+        "json:8"
+      ],
+      "reward": 1.0,
+      "native_passes": 9,
+      "harbor_passes": 9
+    },
+    {
+      "problem": "csplib_014_solitaire_battleships",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_015_schurs_lemma",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_016_traffic_lights",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_018_water_bucket",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "csplib_019_magic_squares_and_sequences",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4",
+        "json:5",
+        "json:6",
+        "json:7",
+        "json:8"
+      ],
+      "reward": 1.0,
+      "native_passes": 9,
+      "harbor_passes": 9
+    },
+    {
+      "problem": "csplib_021_crossfigures",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "csplib_022_bus_driver_scheduling",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_023_magic_hexagon",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "csplib_024_langford",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_026_sports_tournament_scheduling",
+      "instance_ids": [
+        "example",
+        "json:1"
+      ],
+      "reward": 1.0,
+      "native_passes": 2,
+      "harbor_passes": 2
+    },
+    {
+      "problem": "csplib_028_bibd",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_032_max_density_still_life",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2"
+      ],
+      "reward": 1.0,
+      "native_passes": 3,
+      "harbor_passes": 3
+    },
+    {
+      "problem": "csplib_033_word_design",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4",
+        "json:5"
+      ],
+      "reward": 1.0,
+      "native_passes": 6,
+      "harbor_passes": 6
+    },
+    {
+      "problem": "csplib_034_warehouse_location",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_039_rehearsal",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_041_n_fractions",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "csplib_044_steiner",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3"
+      ],
+      "reward": 1.0,
+      "native_passes": 4,
+      "harbor_passes": 4
+    },
+    {
+      "problem": "csplib_049_number_partitioning",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2"
+      ],
+      "reward": 1.0,
+      "native_passes": 3,
+      "harbor_passes": 3
+    },
+    {
+      "problem": "csplib_050_diamond_free",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4",
+        "json:5"
+      ],
+      "reward": 1.0,
+      "native_passes": 6,
+      "harbor_passes": 6
+    },
+    {
+      "problem": "csplib_053_graceful_graphs",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_054_n_queens",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4",
+        "json:5"
+      ],
+      "reward": 1.0,
+      "native_passes": 6,
+      "harbor_passes": 6
+    },
+    {
+      "problem": "csplib_056_sonet",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_057_killer_sudoku",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_067_quasigroup_completion",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_074_maximum_clique",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_076_costas_arrays",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "csplib_084_hadamard_matrix",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "cur_num",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "curious_set_of_integers",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "cutting_stock",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "de_bruijn_sequence",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "devils_word",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "diet",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "dinner",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "discrete_tomography",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "divisible_by_1_through_9",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "dudeney_numbers",
+      "instance_ids": [
+        "example",
+        "json:1"
+      ],
+      "reward": 1.0,
+      "native_passes": 2,
+      "harbor_passes": 2
+    },
+    {
+      "problem": "eighteen_hole_golf",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "equal_sized_groups",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "facility_location",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "fancy_dress",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "fibonacci_even",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "fifty_puzzle",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "finding_celebrities",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "five_brigands",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "five_statements",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "fixed_charge",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "flip_rows_cols",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "flow_free_game",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "flowshop_scheduling",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "football",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "four_islands",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "four_numbers",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "frog_circle",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "futoshiki",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "general_store",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "giant_cat_army",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "handshaking",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "hanging_weights",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "heterosquare",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "hidato",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "huey_dewey_louie",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "initials_queue",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "isbn",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "jobs_puzzle",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "jobshop",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "just_forgotten",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "kakuro",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "kenken",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "knapsack",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "knights_tour",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "mario",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "media_selection",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "minesweeper",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "multi",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "n_puzzle",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "netasgn",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "packing_rectangles",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "prod",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "pythagorean_triplet",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "resource_constrained_project_scheduling",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "revenue_maximization",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "room_assignment",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "send_more_money",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "session1_bank_card",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "session1_five_floors",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "session1_guards_and_apples",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "session1_magic_square",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "session1_money_change",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "session1_thick_as_thieves",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "session2_color_simple",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "session2_maximal_independent_sets",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "session2_movie_scheduling",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "session2_subset_sum",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "session2_subsets_100",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "session3_exodus",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "session3_farmer_and_cows",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "session3_kidney_exchange",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "session3_people_in_a_room",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "session5_climbing_stairs",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "session5_grocery",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "session5_hardy_1729_square",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "set_game",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "sudoku",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "three_coins",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "three_sum",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "tsp",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "twelve_pack",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "who_killed_agatha",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    },
+    {
+      "problem": "wolf_goat_cabbage",
+      "instance_ids": [
+        "example",
+        "json:1",
+        "json:2",
+        "json:3",
+        "json:4"
+      ],
+      "reward": 1.0,
+      "native_passes": 5,
+      "harbor_passes": 5
+    },
+    {
+      "problem": "zebra",
+      "instance_ids": [
+        "example"
+      ],
+      "reward": 1.0,
+      "native_passes": 1,
+      "harbor_passes": 1
+    }
+  ]
+}

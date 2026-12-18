@@ -1,0 +1,49 @@
+{
+  "problem": "csplib_002_template_design",
+  "arm": "native",
+  "trial_id": "1a494619-8432-4b37-b891-ca1557bd8057",
+  "status": "evaluated",
+  "generation_stop_reason": null,
+  "reason": "execution_timeout",
+  "accepted": false,
+  "example_accepted": true,
+  "instance_ids": [
+    "example",
+    "json:2"
+  ],
+  "instance_passes": 1,
+  "submitted_sha256": "a7f48a2c2c7df56c1a6aab23fbe11ac4753154ad9a7c79a47a004b6e12771648",
+  "public_sha256": {
+    "instruction.md": "16be96ac2e66e0a6ef2bba0f1215159e52e327a800e9f5e081568a74abb5cd3b",
+    "task.toml": "b6d28dbacb85790381c61e500404598acf9414e95c47e0e53cc0df34a809beae",
+    "environment/Dockerfile": "87cb73a6c7bfc1305b57feb89e2403c4669811d69ef63f1aba70c5ebcdefe54e",
+    "environment/example.json": "0d6b620980204a1cbca4bded5cf84a8edcea48eb153f0798075f9bdfc9d6fc34",
+    "environment/INPUT.md": "3cfb4248de315126fbe68954fba6809038ac84084242aaeccc1ff206d0f25d77",
+    "environment/CPMPY_SKILL.md": "9d7097ae5387699596b172e628b8bb2bed04ca872066bf0632b666e95107694d"
+  },
+  "served_models": [
+    "deepseek/deepseek-v4.1-flash-1017"
+  ],
+  "input_tokens": 128824,
+  "cached_tokens": 123008,
+  "output_tokens": 10896,
+  "token_price_estimate_usd": "0.00413503552",
+  "started_at": "2026-12-18T08:01:39.781509+00:00",
+  "finished_at": "2026-12-18T08:05:32.997828+00:00",
+  "wall_seconds": 233.2163362260908,
+  "outcomes": [
+    {
+      "id": "example",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "8b885ec6a3a9dd29161b80284eeffaacac4c6e371911d761bad4368b3998ac05"
+    },
+    {
+      "id": "json:2",
+      "accepted": false,
+      "reason": "execution_timeout",
+      "instance_hash": "aa569d28922003810909e38cc5be3666c8a18c2b1e5a48a67772432c92e9c39e"
+    }
+  ],
+  "source_record_sha256": "475aa602967a0d7cea82212fa21a70ff65ef4530356f15fe7d3304ca079bffc4"
+}

@@ -1,0 +1,49 @@
+{
+  "problem": "csplib_026_sports_tournament_scheduling",
+  "arm": "native",
+  "trial_id": "c206e223-fbc4-46fc-883a-4fa2f4f6e27a",
+  "status": "evaluated",
+  "generation_stop_reason": null,
+  "reason": "accepted",
+  "accepted": true,
+  "example_accepted": true,
+  "instance_ids": [
+    "example",
+    "json:1"
+  ],
+  "instance_passes": 2,
+  "submitted_sha256": "d6013583cfe5c62ca9cb4ae75b090282b090f0e46b3a92b44d64aeaddb836608",
+  "public_sha256": {
+    "instruction.md": "7395ab668abfbea485082e67703bf587a2f90d8728967d9db2647aedc101c9ff",
+    "task.toml": "b80c20b85c15b549741fe7068dfb3f0c1c3aa7576e72ed71168e2e4ce708c8b1",
+    "environment/Dockerfile": "87cb73a6c7bfc1305b57feb89e2403c4669811d69ef63f1aba70c5ebcdefe54e",
+    "environment/example.json": "df24a0565f647e51d848f86c1f364f4ac419c4743ef9d3f8279c19be2da83a53",
+    "environment/INPUT.md": "e685caf0ffcdf76f92e86953a3ed9e558e72555de0e5c26ce79d61cfc203d326",
+    "environment/CPMPY_SKILL.md": "9d7097ae5387699596b172e628b8bb2bed04ca872066bf0632b666e95107694d"
+  },
+  "served_models": [
+    "deepseek/deepseek-v4.1-flash-1017"
+  ],
+  "input_tokens": 77433,
+  "cached_tokens": 72320,
+  "output_tokens": 4594,
+  "token_price_estimate_usd": "0.0020643308",
+  "started_at": "2026-12-18T06:59:06.994830+00:00",
+  "finished_at": "2026-12-18T07:00:42.714001+00:00",
+  "wall_seconds": 95.7191973682493,
+  "outcomes": [
+    {
+      "id": "example",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "1ca05782099175f09ef45c09b0ccb07ae55816b4a69450910cc86b00c3c52a9b"
+    },
+    {
+      "id": "json:1",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "e37d97e51be6fea702a5ddba7a0bca3cacdac25f8e9dc3ee3a56a2dba83c03de"
+    }
+  ],
+  "source_record_sha256": "40f48aac3ebcda24741d56ffe48068cd72683ee0ff67b9403d5aa99964267fed"
+}

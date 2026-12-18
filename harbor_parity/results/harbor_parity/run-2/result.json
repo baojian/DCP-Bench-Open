@@ -1,0 +1,102 @@
+{
+  "arm": "harbor",
+  "run": 2,
+  "agent": "Terminus 2 v2.0.0",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "scores": {
+    "multi_passes": 9,
+    "multi_total": 11,
+    "mia": 0.8181818181818182,
+    "example_accuracy": 0.9166666666666666,
+    "strict_task_accuracy": 0.8333333333333334,
+    "abbots_puzzle_pass": true,
+    "instance_passes": 40,
+    "instance_total": 46
+  },
+  "measured_trials": [
+    {
+      "problem": "abbots_puzzle",
+      "trial_id": "5d528fb2-46e4-42f2-9222-548a5cbe1c9e",
+      "accepted": true,
+      "instance_passes": 1,
+      "source_record_sha256": "912b8dd16b105969962296291eff38ac500ab4b6bbe998671dd6cd46f719ca06"
+    },
+    {
+      "problem": "sudoku",
+      "trial_id": "f3decea4-6090-47ae-8170-0496a0eadefd",
+      "accepted": true,
+      "instance_passes": 5,
+      "source_record_sha256": "5497b98a2e0b45c5bb9f844d3ed1cc1ef1926e37289d33694a5a936e57886c11"
+    },
+    {
+      "problem": "aircraft_landing",
+      "trial_id": "902e06d3-5377-4e39-bcad-ee4dd5090aff",
+      "accepted": false,
+      "instance_passes": 0,
+      "source_record_sha256": "3116d8dc47d85d584c301ce3af815d4c11a5b4a16d8a265a61b801f073b8bf62"
+    },
+    {
+      "problem": "fixed_charge",
+      "trial_id": "9c3b3c70-9307-4c6c-8dbd-c92ddebc4d8e",
+      "accepted": true,
+      "instance_passes": 5,
+      "source_record_sha256": "78dc533ad65502fa58ab17526dbddd6d733d02e97b7b37c50d65b54a14de2d5b"
+    },
+    {
+      "problem": "csplib_026_sports_tournament_scheduling",
+      "trial_id": "7bb19318-7530-4121-8e2b-eabe5101394a",
+      "accepted": true,
+      "instance_passes": 2,
+      "source_record_sha256": "9e2d29aa7fcb48323392c01dede828cfd7f99b3d401da2da34034c5d2235d1e3"
+    },
+    {
+      "problem": "csplib_049_number_partitioning",
+      "trial_id": "4395e36a-54cc-4b3f-9f1d-a355a878987f",
+      "accepted": true,
+      "instance_passes": 3,
+      "source_record_sha256": "23be5ac6f84799d22036d0bb223db35cdd75cda9a0800d6e8178849307a6e941"
+    },
+    {
+      "problem": "csplib_044_steiner",
+      "trial_id": "51fbc2c2-713d-4f1e-8095-486a2517b395",
+      "accepted": true,
+      "instance_passes": 4,
+      "source_record_sha256": "5c543a6e4ed84d22055f848ea752df103b0d95dccd8ac96abfa79528b2313a8f"
+    },
+    {
+      "problem": "csplib_050_diamond_free",
+      "trial_id": "715420b0-7421-4d71-a028-d859b5d7ee65",
+      "accepted": true,
+      "instance_passes": 6,
+      "source_record_sha256": "cbdb2325c1a021379c15d6aad6869af657d7a8c83629f9baea9363ceac060da3"
+    },
+    {
+      "problem": "csplib_002_template_design",
+      "trial_id": "e544a0fa-3f9f-4510-8de9-b37c414c2647",
+      "accepted": false,
+      "instance_passes": 1,
+      "source_record_sha256": "7f714bdea2d437e2bd76d9989b2b0dc2f12c71a3ee0114e29389dbed89888ed9"
+    },
+    {
+      "problem": "jobshop",
+      "trial_id": "9f034e35-6d98-4913-a8ee-508611ff239c",
+      "accepted": true,
+      "instance_passes": 5,
+      "source_record_sha256": "e8d73e14ff3c8ee56438ae69553a9a812bced04d62967ceaf9a6e0d0569441f5"
+    },
+    {
+      "problem": "capital_budget",
+      "trial_id": "ea07d7b3-7877-4f86-b7b4-bf2847d15030",
+      "accepted": true,
+      "instance_passes": 5,
+      "source_record_sha256": "ed98512617b170aee982e4cddbabd3545cb82c5e1921d5fcf47ed1de8cb28454"
+    },
+    {
+      "problem": "csplib_032_max_density_still_life",
+      "trial_id": "231c9034-6001-4d2c-8fe3-4a9bd2022cf7",
+      "accepted": true,
+      "instance_passes": 3,
+      "source_record_sha256": "522119d678ed9b6dfbdf1718506f635a4b87608c90d9a3388f3ce2d127f38cae"
+    }
+  ]
+}

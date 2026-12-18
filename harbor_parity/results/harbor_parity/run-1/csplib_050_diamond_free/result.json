@@ -1,0 +1,40 @@
+{
+  "problem": "csplib_050_diamond_free",
+  "arm": "harbor",
+  "trial_id": "93f12c70-b030-43a7-b32f-e039d235ea78",
+  "status": "no_submission",
+  "generation_stop_reason": "agent_timeout",
+  "reason": "missing_model",
+  "accepted": false,
+  "example_accepted": false,
+  "instance_ids": [
+    "example",
+    "json:1",
+    "json:2",
+    "json:3",
+    "json:4",
+    "json:5"
+  ],
+  "instance_passes": 0,
+  "submitted_sha256": null,
+  "public_sha256": {
+    "instruction.md": "69d79169a4f14c419166dab6001ab35768a010efccbdba17519bf60390409195",
+    "task.toml": "f6bf379a5b6555b33a8ca907f6c34f1aef8939f56a511a1923e907da042084f9",
+    "environment/Dockerfile": "87cb73a6c7bfc1305b57feb89e2403c4669811d69ef63f1aba70c5ebcdefe54e",
+    "environment/example.json": "4f4a5150f19e514836f0a0cf1a602df1a3e98d0e3e5b09e77a42dbbda9a72d43",
+    "environment/INPUT.md": "0e3210cfac8e7265fea7ea8080d9a554931263bcaf9f16df54399fec432d6afa",
+    "environment/CPMPY_SKILL.md": "9d7097ae5387699596b172e628b8bb2bed04ca872066bf0632b666e95107694d"
+  },
+  "served_models": [
+    "deepseek/deepseek-v4.1-flash-1017"
+  ],
+  "input_tokens": 139018,
+  "cached_tokens": 124416,
+  "output_tokens": 8450,
+  "token_price_estimate_usd": "0.00428107904",
+  "started_at": "2026-12-18T07:08:59.219007+00:00",
+  "finished_at": "2026-12-18T07:19:44.018565+00:00",
+  "wall_seconds": 644.7995925499126,
+  "outcomes": [],
+  "source_record_sha256": "0effe86a9364c4f396e2ca911302bd97ffa41aa80ec419f5b11690d6dfb055f9"
+}

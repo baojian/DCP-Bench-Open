@@ -102,3 +102,7 @@ Feel free to cite our work as follows:
   url          = {https://doi.org/10.5281/zenodo.17800138}
 }
 ```
+
+## Harbor parity reproduction
+
+[Reproduce the native and Harbor comparison](harbor_parity/REPRODUCE.md) or [inspect the measured task and oracle results](harbor_parity/results/experiment.json).

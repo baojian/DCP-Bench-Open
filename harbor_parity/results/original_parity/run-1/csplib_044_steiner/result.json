@@ -1,0 +1,63 @@
+{
+  "problem": "csplib_044_steiner",
+  "arm": "native",
+  "trial_id": "27552aaf-51e3-4f8f-b7e3-cd40e2b5ea1e",
+  "status": "evaluated",
+  "generation_stop_reason": null,
+  "reason": "accepted",
+  "accepted": true,
+  "example_accepted": true,
+  "instance_ids": [
+    "example",
+    "json:1",
+    "json:2",
+    "json:3"
+  ],
+  "instance_passes": 4,
+  "submitted_sha256": "f4714b9c1f05b9cc7438d8fcf3dd15a378eb268aecb98a0c49319d23aec669a1",
+  "public_sha256": {
+    "instruction.md": "4ad98576c52e3c745c72d735232999e01f54effaa5d01c7a42391de672442981",
+    "task.toml": "6bbf6fb88f0b700271c4353c1d7ff6e4953eb942b8c3aca8a8fdb44a2c2a388b",
+    "environment/Dockerfile": "87cb73a6c7bfc1305b57feb89e2403c4669811d69ef63f1aba70c5ebcdefe54e",
+    "environment/example.json": "c72e48e89956abc500835a41c8e29984d987f06b9c7ee86baefeb83297d83c44",
+    "environment/INPUT.md": "a6bbafeebe8580df419f58939039ebe8276663dff74ea9b28314ef1451e3c83c",
+    "environment/CPMPY_SKILL.md": "9d7097ae5387699596b172e628b8bb2bed04ca872066bf0632b666e95107694d"
+  },
+  "served_models": [
+    "deepseek/deepseek-v4.1-flash-1017"
+  ],
+  "input_tokens": 13546,
+  "cached_tokens": 10240,
+  "output_tokens": 902,
+  "token_price_estimate_usd": "0.0006192816",
+  "started_at": "2026-12-18T07:04:37.070818+00:00",
+  "finished_at": "2026-12-18T07:05:20.963417+00:00",
+  "wall_seconds": 43.89261793391779,
+  "outcomes": [
+    {
+      "id": "example",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "1dd42de9287c1b6a96c617376c0df6b8304485783ed0b4803f1aac0f119471a5"
+    },
+    {
+      "id": "json:1",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "6caf899d67cf6d60680d8645cc09837f8d48c4d85ba0f8a4f112428fd03c358d"
+    },
+    {
+      "id": "json:2",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "47be4ac5a4037bf89b3e7681587afbf75c3d2ea6167953e8700d73adeaed5a3f"
+    },
+    {
+      "id": "json:3",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "77ea96353034196575a269b9143c4ae831f73d722fcc9c62aaff6d906537c156"
+    }
+  ],
+  "source_record_sha256": "166397a4e54f4a002b528a57153a2f7c5d618504e8bde972439fd099e0730054"
+}

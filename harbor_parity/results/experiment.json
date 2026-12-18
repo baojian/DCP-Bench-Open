@@ -1,0 +1,88 @@
+{
+  "benchmark_commit": "3f7e121301e0ea4565e20d8ee0660e799686c194",
+  "harbor_commit": "96c86af3bc6d7e92f21fc771d21273be4714c8e9",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "metrics": {
+    "mia": {
+      "native": {
+        "runs": [
+          0.7272727272727273,
+          0.9090909090909091,
+          0.8181818181818182
+        ],
+        "mean": 0.8181818181818182,
+        "sample_sem": 0.052486388108147784
+      },
+      "harbor": {
+        "runs": [
+          0.9090909090909091,
+          0.8181818181818182,
+          0.8181818181818182
+        ],
+        "mean": 0.8484848484848485,
+        "sample_sem": 0.030303030303030276
+      },
+      "ranges_overlap": true
+    },
+    "example_accuracy": {
+      "native": {
+        "runs": [
+          0.8333333333333334,
+          1,
+          0.9166666666666666
+        ],
+        "mean": 0.9166666666666666,
+        "sample_sem": 0.04811252243246881
+      },
+      "harbor": {
+        "runs": [
+          0.9166666666666666,
+          0.9166666666666666,
+          1
+        ],
+        "mean": 0.9444444444444444,
+        "sample_sem": 0.027777777777777794
+      },
+      "ranges_overlap": true
+    },
+    "strict_task_accuracy": {
+      "native": {
+        "runs": [
+          0.75,
+          0.9166666666666666,
+          0.8333333333333334
+        ],
+        "mean": 0.8333333333333334,
+        "sample_sem": 0.04811252243246881
+      },
+      "harbor": {
+        "runs": [
+          0.9166666666666666,
+          0.8333333333333334,
+          0.8333333333333334
+        ],
+        "mean": 0.8611111111111112,
+        "sample_sem": 0.027777777777777755
+      },
+      "ranges_overlap": true
+    }
+  },
+  "mse": 0.05050505050505051,
+  "model_cost_usd_including_smoke": "0.230307335",
+  "excluded_smoke_trials": 10,
+  "agent": "Terminus 2 v2.0.0",
+  "solver_config_digest": "sha256:e2a8e21ab8dec3f58e0345e0f5419f89f40c5dd55641b83eeef760c3f4aab67a",
+  "native_limits": {
+    "execution_timeout": 60,
+    "reference_timeout": 60,
+    "compilation_timeout": 120,
+    "memory_mb": 2048,
+    "cpus": 1
+  },
+  "terminal_tool_sha256": {
+    "tmux": "6684c9b0bd4af08461f9e476e0abee9c3f08daa5d55ed6fb7c663c000e09f83d",
+    "libevent_core-2.1.so.7": "2d04f8e4a4cd0cf3dfe214f655298b6819cf7b1ce5677c461b904830bcdb2f8f",
+    "libutempter.so.0": "d55f4fd318d57f674c2572cb45cd93f7b6f964409421e03a6186a340919f4c39"
+  },
+  "seed": null
+}

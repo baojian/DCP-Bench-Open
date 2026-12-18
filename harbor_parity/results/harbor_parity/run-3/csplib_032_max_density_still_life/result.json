@@ -1,0 +1,56 @@
+{
+  "problem": "csplib_032_max_density_still_life",
+  "arm": "harbor",
+  "trial_id": "7bd1c37a-828b-4c9e-a876-9341b67c8a5c",
+  "status": "evaluated",
+  "generation_stop_reason": null,
+  "reason": "accepted",
+  "accepted": true,
+  "example_accepted": true,
+  "instance_ids": [
+    "example",
+    "json:1",
+    "json:2"
+  ],
+  "instance_passes": 3,
+  "submitted_sha256": "c6f42632d49f7a2856b08036596263d49ccf256004e03e1f6ae59929550faf81",
+  "public_sha256": {
+    "instruction.md": "aed119290e373dfb47815003c287df9f3054b3bc6c34ea36f5558fd419c468fa",
+    "task.toml": "0d3ad063d6b64c79e31d437331a7ca1a9cc529b2da47c9ad8f4ee92973379601",
+    "environment/Dockerfile": "87cb73a6c7bfc1305b57feb89e2403c4669811d69ef63f1aba70c5ebcdefe54e",
+    "environment/example.json": "53504f015934acc6ddd637fad8e0f80d3a7aba1691293365a44d2a20290fdfd9",
+    "environment/INPUT.md": "83bac537616fb05d8bc6d789cb2ce6874f6f36e256c4bbc28d95c9fc078ab882",
+    "environment/CPMPY_SKILL.md": "9d7097ae5387699596b172e628b8bb2bed04ca872066bf0632b666e95107694d"
+  },
+  "served_models": [
+    "deepseek/deepseek-v4.1-flash-1017"
+  ],
+  "input_tokens": 88471,
+  "cached_tokens": 82176,
+  "output_tokens": 6300,
+  "token_price_estimate_usd": "0.00271070744",
+  "started_at": "2026-12-18T08:01:39.786804+00:00",
+  "finished_at": "2026-12-18T08:04:15.637324+00:00",
+  "wall_seconds": 155.85054451227188,
+  "outcomes": [
+    {
+      "id": "example",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "6ea2976b565844a6e67fad8155e54578906a24b64bf9b5a5f2338057b46f83af"
+    },
+    {
+      "id": "json:1",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "39cc44bdce2147ea10497376b5813d7409a4fcbef110658f9724b0c2e9b48e55"
+    },
+    {
+      "id": "json:2",
+      "accepted": true,
+      "reason": "accepted",
+      "instance_hash": "006dc4849781097c110e2bdbc2ed7606338303ac6f0e9e950cf1cf948cd29bba"
+    }
+  ],
+  "source_record_sha256": "bacf9df54f70e47e5dc082483f86ceeaa0d0edd03d4800d1425df651849cac45"
+}
